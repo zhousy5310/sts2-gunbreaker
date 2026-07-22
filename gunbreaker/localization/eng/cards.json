@@ -1,0 +1,14 @@
+{
+    "GUNBREAKER-BURST_STRIKE.title": "Burst Strike",
+    "GUNBREAKER-BURST_STRIKE.description": "Deal {Damage:diff()} damage. Add 1 [gold]Continuation[/gold] to your [gold]hand[/gold].",
+    "GUNBREAKER-CONTINUATION.title": "Continuation",
+    "GUNBREAKER-CONTINUATION.description": "Deal {Damage:diff()} damage. Gain {StrengthPower} [gold]Strength[/gold] this turn.",
+    "GUNBREAKER-GNASHING_FANG.title": "Gnashing Fang",
+    "GUNBREAKER-GNASHING_FANG.description": "Deal {Damage:diff()} damage. Choose 1 [gold]Savage Claw[/gold] from your draw pile and put it into your [gold]hand[/gold]. It costs 1 less this turn.",
+    "GUNBREAKER-GNASHING_FANG.selectionScreenPrompt": "Choose a Savage Claw to put into your hand.",
+    "GUNBREAKER-SAVAGE_CLAW.title": "Savage Claw",
+    "GUNBREAKER-SAVAGE_CLAW.description": "Deal {Damage:diff()} damage. Choose 1 [gold]Wicked Talon[/gold] from your draw pile and put it into your [gold]hand[/gold]. It costs 1 less this turn.",
+    "GUNBREAKER-SAVAGE_CLAW.selectionScreenPrompt": "Choose a Wicked Talon to put into your hand.",
+    "GUNBREAKER-WICKED_TALON.title": "Wicked Talon",
+    "GUNBREAKER-WICKED_TALON.description": "Deal {Damage:diff()} damage. "
+}

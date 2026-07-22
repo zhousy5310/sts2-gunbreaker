@@ -1,0 +1,40 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# .NET build output
+bin/
+obj/
+
+# Python-generated cache files
+__pycache__/
+*.py[cod]
+
+# Machine-specific build configuration
+Gunbreaker.local.props
+
+# Editor-specific configuration
+.vscode/
+.vs/
+.idea/
+
+# Local agent configuration
+.agents/
+.codex/
+
+# Packaged build output
+*.pck
+*.dll
+*.pdb
+publish/
+releases/
+
+# Environment variables and credentials
+.env
+.env.*
+*.credentials
+credentials.*
+
+# Operating-system files
+.DS_Store
+Thumbs.db

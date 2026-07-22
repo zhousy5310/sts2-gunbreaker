@@ -1,0 +1,57 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>true</ImplicitUsings>
+    <LangVersion>13.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+  </PropertyGroup>
+
+  <!-- Machine-specific paths belong in this ignored local file. -->
+  <Import Project="Gunbreaker.local.props" Condition="Exists('Gunbreaker.local.props')" />
+
+  <PropertyGroup>
+    <Sts2DataDir Condition="'$(Sts2DataDir)' == ''">$(Sts2Dir)\data_sts2_windows_x86_64</Sts2DataDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="sts2">
+      <HintPath>$(Sts2DataDir)\sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="0Harmony">
+      <HintPath>$(Sts2DataDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="BaseLib">
+      <HintPath>$(Sts2Dir)/mods/BaseLib/BaseLib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+  <!-- <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.3.7" /> -->
+  </ItemGroup>
+
+
+  <!-- 自动复制dll和json -->
+  <Target Name="Copy Mod" AfterTargets="PostBuildEvent">
+    <Message Text="Copying mod to Slay the Spire 2 mods folder..." Importance="high" />
+    <MakeDir Directories="$(Sts2Dir)\mods\" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(Sts2Dir)\mods\$(MSBuildProjectName)\" />
+    <Copy SourceFiles="$(MSBuildProjectName).json" DestinationFolder="$(Sts2Dir)/mods/$(MSBuildProjectName)/" />
+  </Target>
+
+  <!-- 自动导出pck -->
+  <Target Name="ExportPck">
+  <Message Text="Copying PCK to Slay the Spire 2 mods folder..." Importance="high" />
+  <MakeDir Directories="$(Sts2Dir)\mods\$(MSBuildProjectName)\" />
+  <Exec
+    Command="&quot;$(GodotExe)&quot; --headless --path &quot;$(MSBuildProjectDirectory)&quot; --export-pack &quot;Windows Desktop&quot; &quot;$(Sts2Dir)\mods\$(MSBuildProjectName)\$(MSBuildProjectName).pck&quot;"
+    EnvironmentVariables="IsInnerGodotExport=true;MSBUILDDISABLENODEREUSE=1"
+    ContinueOnError="WarnAndContinue" />
+  </Target>
+
+  <!-- Build命令为：dotnet msbuild -target:ExportPck -->
+</Project>
