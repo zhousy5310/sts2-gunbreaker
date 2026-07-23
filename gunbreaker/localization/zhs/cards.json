@@ -1,14 +1,14 @@
 {
     "GUNBREAKER-BURST_STRIKE.title": "爆发击",
-    "GUNBREAKER-BURST_STRIKE.description": "造成{Damage:diff()}点伤害。将1张[gold]续剑[/gold]加入你的[gold]手牌[/gold]。",
+    "GUNBREAKER-BURST_STRIKE.description": "造成{Damage:diff()}点伤害。[gold]续剑[/gold]",
     "GUNBREAKER-CONTINUATION.title": "续剑",
-    "GUNBREAKER-CONTINUATION.description": "造成{Damage:diff()}。本回合增加 {StrengthPower} [gold]力量[/gold].",
+    "GUNBREAKER-CONTINUATION.description": "造成{Damage:diff()}点伤害。本回合增加 {StrengthPower} [gold]力量[/gold].",
     "GUNBREAKER-GNASHING_FANG.title": "烈牙",
-    "GUNBREAKER-GNASHING_FANG.description": "造成{Damage:diff()}点伤害。从抽牌堆中选择1张[gold]猛兽爪[/gold]加入你的[gold]手牌[/gold]。",
+    "GUNBREAKER-GNASHING_FANG.description": "造成{Damage:diff()}点伤害。\n [gold]续剑[/gold] [gold]连击[/gold] 猛兽爪。",
     "GUNBREAKER-GNASHING_FANG.selectionScreenPrompt": "选择1张猛兽爪加入你的手牌。",
     "GUNBREAKER-SAVAGE_CLAW.title": "猛兽爪",
-    "GUNBREAKER-SAVAGE_CLAW.description": "造成{Damage:diff()}点伤害。",
+    "GUNBREAKER-SAVAGE_CLAW.description": "造成{Damage:diff()}点伤害。\n [gold]续剑[/gold] [gold]连击[/gold] 凶禽爪。",
     "GUNBREAKER-SAVAGE_CLAW.selectionScreenPrompt": "选择1张凶禽爪加入你的手牌。",
     "GUNBREAKER-WICKED_TALON.title": "凶禽爪",
-    "GUNBREAKER-WICKED_TALON.description": "造成{Damage:diff()}点伤害。"
+    "GUNBREAKER-WICKED_TALON.description": "造成{Damage:diff()}点伤害。\n [gold]续剑[/gold] "
 }

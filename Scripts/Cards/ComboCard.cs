@@ -12,8 +12,11 @@ public abstract class ComboCard<TNextCard> : TestCardModel
 {
     public Type NextCard => typeof(TNextCard);
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords =>
+        [.. base.CanonicalKeywords, GunbreakerKeywords.Combo];
+
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
-        [HoverTipFactory.FromCard<TNextCard>()];
+        [.. base.ExtraHoverTips, HoverTipFactory.FromCard<TNextCard>()];
 
     protected ComboCard(
         int energyCost,
@@ -25,17 +28,12 @@ public abstract class ComboCard<TNextCard> : TestCardModel
     {
     }
 
-    protected sealed override async Task OnPlay(
+    protected sealed override async Task OnPlayAfterEffect(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
-        await OnPlayBeforeCombo(choiceContext, cardPlay);
         await SelectNextCard(choiceContext);
     }
-
-    protected abstract Task OnPlayBeforeCombo(
-        PlayerChoiceContext choiceContext,
-        CardPlay cardPlay);
 
     private async Task SelectNextCard(PlayerChoiceContext choiceContext)
     {

@@ -29,13 +29,15 @@ public class GnashingFang : ComboCard<SavageClaw>
     // 卡牌的基础属性（例如这里是伤害）
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(12, ValueProp.Move)];
 
+    protected override bool GeneratesContinuation => true;
+
     public GnashingFang() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary)
     {
         
     }
 
     // 打出时的效果逻辑
-    protected override async Task OnPlayBeforeCombo(
+    protected override async Task OnPlayEffect(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
