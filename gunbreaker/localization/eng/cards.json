@@ -1,14 +1,14 @@
 {
     "GUNBREAKER-BURST_STRIKE.title": "Burst Strike",
-    "GUNBREAKER-BURST_STRIKE.description": "Deal {Damage:diff()} damage. [gold]Continuation[/gold].",
+    "GUNBREAKER-BURST_STRIKE.description": "Deal {Damage:diff()} damage. \n[gold]Continuation[/gold].",
     "GUNBREAKER-CONTINUATION.title": "Continuation",
     "GUNBREAKER-CONTINUATION.description": "Deal {Damage:diff()} damage. Gain {StrengthPower} [gold]Strength[/gold] this turn.",
     "GUNBREAKER-GNASHING_FANG.title": "Gnashing Fang",
-    "GUNBREAKER-GNASHING_FANG.description": "Deal {Damage:diff()} damage. [gold]Continuation[/gold]. [gold]Combo[/gold] Savage Claw.",
+    "GUNBREAKER-GNASHING_FANG.description": "Deal {Damage:diff()} damage. \n[gold]Continuation[/gold].\n[gold]Combo[/gold] Savage Claw.",
     "GUNBREAKER-GNASHING_FANG.selectionScreenPrompt": "Choose a Savage Claw to put into your hand.",
     "GUNBREAKER-SAVAGE_CLAW.title": "Savage Claw",
-    "GUNBREAKER-SAVAGE_CLAW.description": "Deal {Damage:diff()} damage. [gold]Continuation[/gold]. [gold]Combo[/gold] Wicked Talon.",
+    "GUNBREAKER-SAVAGE_CLAW.description": "Deal {Damage:diff()} damage. \n[gold]Continuation[/gold].\n[gold]Combo[/gold] Wicked Talon.",
     "GUNBREAKER-SAVAGE_CLAW.selectionScreenPrompt": "Choose a Wicked Talon to put into your hand.",
     "GUNBREAKER-WICKED_TALON.title": "Wicked Talon",
-    "GUNBREAKER-WICKED_TALON.description": "Deal {Damage:diff()} damage. [gold]Continuation[/gold]."
+    "GUNBREAKER-WICKED_TALON.description": "Deal {Damage:diff()} damage. \n[gold]Continuation[/gold]."
 }
