@@ -41,6 +41,7 @@ public sealed class ComboPower : CustomPowerModel
             KeenEdge => typeof(BrutalShell),
             BrutalShell => typeof(SolidBarrel),
             DemonSlice => typeof(DemonSlaughter),
+            DemonSlaughter => typeof(FatedCircle),
             GnashingFang => typeof(SavageClaw),
             SavageClaw => typeof(WickedTalon),
             _ => null
