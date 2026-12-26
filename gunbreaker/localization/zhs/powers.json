@@ -1,0 +1,9 @@
+{
+    "GUNBREAKER-COMBO_POWER.title": "连击",
+    "GUNBREAKER-COMBO_POWER.description": "[gold]利刃斩 → 残暴弹 → 迅连斩[/gold]\n[gold]恶魔切 → 恶魔杀[/gold]\n[gold]烈牙 → 猛兽爪 → 凶禽爪[/gold]\n打出上述招式后，从抽牌堆或手牌中选择1张对应的下一招。若在抽牌堆中，将其加入手牌。本回合该牌费用减少1点。所有连击每回合共用1次，此效果不可叠加。",
+    "GUNBREAKER-COMBO_POWER.selectionScreenPrompt": "选择1张牌作为连击的下一招。",
+    "GUNBREAKER-CRYSTAL_CARTRIDGE_POWER.description": "你打出的下一张[gold]消耗子弹[/gold]的牌费用减少2点。每打出一张此类牌，消耗1层晶壤。",
+    "GUNBREAKER-CRYSTAL_CARTRIDGE_POWER.title": "晶壤",
+    "GUNBREAKER-RELOAD_POWER.title": "装填",
+    "GUNBREAKER-RELOAD_POWER.description": "每积累5层[gold]装填[/gold]，消耗这5层并将1张[gold]晶壤[/gold]加入手牌。剩余层数保留至本场战斗结束。"
+}

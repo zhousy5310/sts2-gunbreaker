@@ -13,6 +13,8 @@
 
   <PropertyGroup>
     <Sts2DataDir Condition="'$(Sts2DataDir)' == ''">$(Sts2Dir)\data_sts2_windows_x86_64</Sts2DataDir>
+    <BaseLibPath Condition="'$(BaseLibPath)' == '' and Exists('$(Sts2Dir)\mods\BaseLib\BaseLib.dll')">$(Sts2Dir)\mods\BaseLib\BaseLib.dll</BaseLibPath>
+    <BaseLibPath Condition="'$(BaseLibPath)' == ''">$(Sts2Dir)\..\..\workshop\content\2868840\3737335127\BaseLib\BaseLib.dll</BaseLibPath>
   </PropertyGroup>
 
   <ItemGroup>
@@ -27,13 +29,15 @@
     </Reference>
 
     <Reference Include="BaseLib">
-      <HintPath>$(Sts2Dir)/mods/BaseLib/BaseLib.dll</HintPath>
+      <HintPath>$(BaseLibPath)</HintPath>
       <Private>false</Private>
     </Reference>
 
-  <!-- <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.3.7" /> -->
   </ItemGroup>
 
+  <Target Name="CheckBaseLib" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(BaseLibPath)')" Text="BaseLib.dll was not found at $(BaseLibPath). Set BaseLibPath in Gunbreaker.local.props to the installed DLL." />
+  </Target>
 
   <!-- 自动复制dll和json -->
   <Target Name="Copy Mod" AfterTargets="PostBuildEvent">
@@ -44,13 +48,12 @@
   </Target>
 
   <!-- 自动导出pck -->
-  <Target Name="ExportPck">
+  <Target Name="ExportPck" DependsOnTargets="Build">
   <Message Text="Copying PCK to Slay the Spire 2 mods folder..." Importance="high" />
   <MakeDir Directories="$(Sts2Dir)\mods\$(MSBuildProjectName)\" />
   <Exec
     Command="&quot;$(GodotExe)&quot; --headless --path &quot;$(MSBuildProjectDirectory)&quot; --export-pack &quot;Windows Desktop&quot; &quot;$(Sts2Dir)\mods\$(MSBuildProjectName)\$(MSBuildProjectName).pck&quot;"
-    EnvironmentVariables="IsInnerGodotExport=true;MSBUILDDISABLENODEREUSE=1"
-    ContinueOnError="WarnAndContinue" />
+    EnvironmentVariables="IsInnerGodotExport=true;MSBUILDDISABLENODEREUSE=1" />
   </Target>
 
   <!-- Build命令为：dotnet msbuild -target:ExportPck -->

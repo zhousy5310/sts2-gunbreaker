@@ -1,0 +1,17 @@
+{
+    "GUNBREAKER-GUNBREAKER_CHARACTER.title": "The Gunbreaker",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.titleObject": "the Gunbreaker",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.description": "A bodyguard with a gunblade and one last contract.\nFire off [gold]Continuation[/gold] between blows. Find the [gold]Combo[/gold] Power to chain attacks.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.pronounSubject": "they",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.pronounObject": "them",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.pronounPossessive": "theirs",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.possessiveAdjective": "their",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.cardsModifierTitle": "Gunbreaker Cards",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.cardsModifierDescription": "Gunbreaker cards can appear in rewards and shops.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.aromaPrinciple": "Hot steel. A trace of gunpowder.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.banter.alive.endTurnPing": "I've got you covered.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.banter.dead.endTurnPing": "Keep going. I'll catch up.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.eventDeathPrevention": "Still one round left.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.goldMonologue": "That'll cover the repairs.",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.unlockText": "Available from the start."
+}

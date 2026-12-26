@@ -1,0 +1,9 @@
+{
+    "GUNBREAKER-COMBO_POWER.title": "Combo",
+    "GUNBREAKER-COMBO_POWER.description": "[gold]Keen Edge → Brutal Shell → Solid Barrel[/gold]\n[gold]Demon Slice → Demon Slaughter[/gold]\n[gold]Gnashing Fang → Savage Claw → Wicked Talon[/gold]\nOnce per turn across all chains, after you play one of these attacks, choose the next attack in its chain from your draw pile or hand. Put it in your hand if needed. It costs 1 less this turn. Does not stack.",
+    "GUNBREAKER-COMBO_POWER.selectionScreenPrompt": "Choose the next attack for Combo.",
+    "GUNBREAKER-CRYSTAL_CARTRIDGE_POWER.description": "Your next [gold]Bullet-Consuming[/gold] card costs 2 less Energy. Spend 1 charge per card.",
+    "GUNBREAKER-CRYSTAL_CARTRIDGE_POWER.title": "Crystal Cartridge",
+    "GUNBREAKER-RELOAD_POWER.title": "Reload",
+    "GUNBREAKER-RELOAD_POWER.description": "For every 5 stacks of [gold]Reload[/gold], spend 5 stacks to add 1 [gold]Crystal Cartridge[/gold] to your hand. Unspent stacks carry over between turns."
+}

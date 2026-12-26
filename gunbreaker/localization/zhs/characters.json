@@ -1,0 +1,17 @@
+{
+    "GUNBREAKER-GUNBREAKER_CHARACTER.title": "绝枪战士",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.titleObject": "绝枪战士",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.description": "一名手持枪刃的护卫，为最后一份委托踏入尖塔。\n在攻击间隙使出[gold]续剑[/gold]，找到[gold]连击[/gold]能力牌后还能衔接招式。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.pronounSubject": "这名护卫",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.pronounObject": "这名护卫",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.pronounPossessive": "这名护卫的",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.possessiveAdjective": "这名护卫的",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.cardsModifierTitle": "绝枪战士卡牌",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.cardsModifierDescription": "绝枪战士的卡牌可以出现在奖励和商店中。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.aromaPrinciple": "灼热的钢铁，夹着一丝硝烟味。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.banter.alive.endTurnPing": "我来掩护你。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.banter.dead.endTurnPing": "先走吧，我会跟上的。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.eventDeathPrevention": "还剩一发。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.goldMonologue": "修理费有着落了。",
+    "GUNBREAKER-GUNBREAKER_CHARACTER.unlockText": "初始即可使用。"
+}

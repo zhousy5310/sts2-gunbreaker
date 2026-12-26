@@ -5,11 +5,7 @@ namespace gunbreaker.Scripts.Cards;
 
 public static class GunbreakerKeywords
 {
-    [CustomEnum("COMBO")]
+    [CustomEnum("BULLET_CONSUMING")]
     [KeywordProperties(AutoKeywordPosition.None)]
-    public static CardKeyword Combo;
-
-    [CustomEnum("CONTINUATION")]
-    [KeywordProperties(AutoKeywordPosition.None)]
-    public static CardKeyword Continuation;
+    public static CardKeyword BulletConsuming;
 }
